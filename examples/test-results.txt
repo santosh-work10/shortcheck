@@ -1,0 +1,13 @@
+test_fail (test_shortcheck.IntegrationTests.test_fail) ... ok
+test_invalid_file (test_shortcheck.IntegrationTests.test_invalid_file) ... ok
+test_pass (test_shortcheck.IntegrationTests.test_pass) ... ok
+test_warn_strict (test_shortcheck.IntegrationTests.test_warn_strict) ... ok
+test_events (test_shortcheck.UnitTests.test_events) ... ok
+test_fraction (test_shortcheck.UnitTests.test_fraction) ... ok
+test_metadata_checks (test_shortcheck.UnitTests.test_metadata_checks) ... ok
+test_number (test_shortcheck.UnitTests.test_number) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.749s
+
+OK

@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0",
+  "file": "synthetic-fail.mp4",
+  "status": "fail",
+  "metadata": {
+    "duration_seconds": 3.0,
+    "width": 320,
+    "height": 180,
+    "display_width": 320.0,
+    "display_height": 180,
+    "display_aspect_ratio": 1.7777777777777777,
+    "sample_aspect_ratio": 1.0,
+    "rotation_degrees": 0.0,
+    "average_fps": 12.0,
+    "nominal_fps": 12.0,
+    "video_codec": "h264",
+    "video_stream_index": 0,
+    "audio_stream_count": 0,
+    "audio_codec": null,
+    "audio_stream_index": null
+  },
+  "analysis": {
+    "scanned": true,
+    "audio_measured": false,
+    "black": [
+      {
+        "start": 0,
+        "end": 2.917,
+        "duration": 2.917
+      }
+    ],
+    "freeze": [
+      {
+        "start": 0,
+        "end": 3.0,
+        "duration": 3.0
+      }
+    ]
+  },
+  "issues": [
+    {
+      "code": "ASPECT",
+      "severity": "fail",
+      "message": "Display aspect 1.7777777777777777; expected 0.5625 (relative tolerance 2.0%)"
+    },
+    {
+      "code": "RESOLUTION",
+      "severity": "fail",
+      "message": "Display dimensions 320.0\u00d7180; minimum 720\u00d71280"
+    },
+    {
+      "code": "FPS",
+      "severity": "fail",
+      "message": "Average metadata frame rate 12.0; minimum 24fps"
+    },
+    {
+      "code": "NO_AUDIO",
+      "severity": "fail",
+      "message": "No audio stream found"
+    },
+    {
+      "code": "BLACK",
+      "severity": "warn",
+      "message": "Black interval 0\u20132.917s (2.917s)"
+    },
+    {
+      "code": "FREEZE",
+      "severity": "warn",
+      "message": "Freeze interval 0\u20133s (3s)"
+    }
+  ]
+}

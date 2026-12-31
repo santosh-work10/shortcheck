@@ -1,0 +1,31 @@
+ShortCheck 0.1.0 — verified demo
+Python 3.12.16
+ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+test_fail (test_shortcheck.IntegrationTests.test_fail) ... ok
+test_invalid_file (test_shortcheck.IntegrationTests.test_invalid_file) ... ok
+test_pass (test_shortcheck.IntegrationTests.test_pass) ... ok
+test_warn_strict (test_shortcheck.IntegrationTests.test_warn_strict) ... ok
+test_events (test_shortcheck.UnitTests.test_events) ... ok
+test_fraction (test_shortcheck.UnitTests.test_fraction) ... ok
+test_metadata_checks (test_shortcheck.UnitTests.test_metadata_checks) ... ok
+test_number (test_shortcheck.UnitTests.test_number) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.749s
+
+OK
+
+Synthetic pass exit: 0
+ShortCheck 0.1.0 | synthetic-pass.mp4 | PASS
+720×1280 encoded · 720.0×1280 display · 30.0 fps · 3.0s
+Video: h264 | Audio: aac | Decode scan: yes
+Synthetic fail exit: 1
+ShortCheck 0.1.0 | synthetic-fail.mp4 | FAIL
+320×180 encoded · 320.0×180 display · 12.0 fps · 3.0s
+Video: h264 | Audio: none | Decode scan: yes
+[FAIL] ASPECT: Display aspect 1.7777777777777777; expected 0.5625 (relative tolerance 2.0%)
+[FAIL] RESOLUTION: Display dimensions 320.0×180; minimum 720×1280
+[FAIL] FPS: Average metadata frame rate 12.0; minimum 24fps
+[FAIL] NO_AUDIO: No audio stream found
+[WARN] BLACK: Black interval 0–2.917s (2.917s)
+[WARN] FREEZE: Freeze interval 0–3s (3s)

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0",
+  "file": "synthetic-pass.mp4",
+  "status": "pass",
+  "metadata": {
+    "duration_seconds": 3.0,
+    "width": 720,
+    "height": 1280,
+    "display_width": 720.0,
+    "display_height": 1280,
+    "display_aspect_ratio": 0.5625,
+    "sample_aspect_ratio": 1.0,
+    "rotation_degrees": 0.0,
+    "average_fps": 30.0,
+    "nominal_fps": 30.0,
+    "video_codec": "h264",
+    "video_stream_index": 0,
+    "audio_stream_count": 1,
+    "audio_codec": "aac",
+    "audio_stream_index": 1
+  },
+  "analysis": {
+    "scanned": true,
+    "audio_measured": true,
+    "mean_volume_dbfs": -21.1,
+    "max_volume_dbfs": -17.5,
+    "silence": [],
+    "black": [],
+    "freeze": []
+  },
+  "issues": []
+}
