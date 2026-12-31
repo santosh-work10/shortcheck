@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortcheck"
+version = "0.1.0"
+description = "Offline FFmpeg-based quality control for vertical short videos"
+requires-python = ">=3.9"
+readme = "README.md"
+dependencies = []
+license = {file = "LICENSE"}
+
+[project.scripts]
+shortcheck = "shortcheck:main"
+
+[tool.setuptools]
+py-modules = ["shortcheck"]
